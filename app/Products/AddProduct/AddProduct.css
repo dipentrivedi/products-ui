@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+.add-product-container {
+    border-color: grey;
+    background-color: lightgrey;
+    border-width: 10px;
+    border-style: solid;
+    padding: 16px;
+    margin-top: 16px;
+    border-radius: 8px;
+    max-width: 400px;
+}
+
+.add-product-header {
+    padding-bottom: 5px;
+    justify-content: left;
+}
+
+.add-product-input {
+ margin-right: 8px;
+ background-color: white; 
+ border-radius: 4px; 
+ padding: 4px; 
+}

@@ -1,0 +1,35 @@
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border: 10px solid hsl(172, 85%, 51%);
+    background-color: hsl(172, 85%, 90%);
+    border-radius: 8px;
+    max-width: 600px; 
+}
+
+.product-list-header { 
+    align-items: center; 
+    margin-bottom: 12px;
+    border-radius: 18px;
+    border-color: black;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.product-list-item {
+    display: flex;
+    gap: 16px;
+    padding-top: 5px;
+}
+
+.button {
+  background-color: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 8px 14px 5px 14px;
+  border-radius: 2px;
+  cursor: pointer;
+}
